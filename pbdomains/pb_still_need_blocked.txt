@@ -53,6 +53,7 @@ bitcaelladmin.cc
 bitgate.exchange
 bitget.blog
 bitget.directory
+bithashcapital.com
 bitinode.top
 bitpointmarkets.com
 bitsptrading.com
@@ -252,6 +253,7 @@ maljp.net
 mantrascapitals.com
 meazmiii.github.io
 megasafetrading.com
+metalx.bond
 metroglobaloption.pro
 mgbsales.com
 minhex.com
@@ -284,6 +286,7 @@ oveicc.vip
 oyen.bet
 pand.eu.cc
 pc.azureexch.com
+pc.keeta.com.ph
 pc.zyinter.ai
 pc2.xm-hsj.com
 pctrusttrade.pages.dev
@@ -295,6 +298,7 @@ pl2.revleo.eu.cc
 poloniex.cc
 ppnode.cc
 protenzamarketshub.com
+ptatproonline.store
 qixiangtanjing.com
 qryptoxvip.com
 qryptoxvip.net
@@ -315,6 +319,7 @@ sbl.emsshpt.com
 seb178.vip
 site.hkbtc.si
 site.hkbtc.tw
+smat-assetsearn.com
 solvexatrading.com
 staging.batonexus.com
 star2.gd-168.com
@@ -363,6 +368,7 @@ web.centuries.cc
 web.domoex.xyz
 web.eeoohe.cn
 web.imwebkgc.cfd
+web.januchacon.io
 web.kgcex.xyz
 web.kgcex1.com
 web.metatwowebthreeqjansj.io
