@@ -2,9 +2,11 @@
 18.144.22.127.nip.io
 18.144.22.127.sslip.io
 account.primeexperttrading.com
+agrominers.trade
 alpacoin.icu
 apexioninvest.com
 app.iqtarget.org
+area.timberlineplus.org
 aurora-st.org
 batonexna.cc
 batonexna.net
@@ -18,7 +20,6 @@ bitnalu.com
 bizzan.pro
 black-nopopup.mzsdno.cc
 black-yf.yefsd.cc
-blocxhuba.com
 blue-nopopup.mzsdno.cc
 blue-white.mzsd.cc
 blue-yf.yefsd.cc
@@ -42,6 +43,8 @@ coinbase001.com
 comhhtt.cc
 cropynex.com
 crypt2safepro.com
+defitrustinvestment.com
+digitaloptionstrade.com
 ec2-15-135-38-127.ap-southeast-2.compute.amazonaws.com
 ec2-15-175-232-73.ca-central-1.compute.amazonaws.com
 europeancryptounionplatform.pro
@@ -100,6 +103,7 @@ octtoken.com
 oil.codemind.top
 oncryptblock.com
 oncryptochains.com
+optionscontractpro.com
 orange-nopopup.mzsdno.cc
 orange-yf.yefsd.cc
 oslpeb.com
@@ -110,6 +114,7 @@ pl1.extriyoi.cc
 primeexperttrading.com
 purple-nopopup.mzsdno.cc
 purple-white.mzsd.cc
+rapidoexpertrade.com
 saxhtgl.cc
 sbicontract.it.com
 sbigloapp.top
@@ -126,6 +131,7 @@ swoflew.vip
 synthetix-usa.com
 tdtradingbots.com
 teslastocktrends.com
+thetastytraders.com
 tmgmsupport.com
 tradesignalfex.pro
 tradevault.globalfinanx.com
@@ -137,16 +143,20 @@ venetty.xyz
 vistafortresscapitals.com
 vodapay-coza.cc
 voptions.qrre.live
+web.cwwwcoin-piq.com
+web.cwwwcoin-piw.com
 web.mitoken.sbs
-web.veiconsenufi.shop
+web.toph5j8c.top
 web3defipro.com
 winddexv001.shop
 wltmax.live
 wltmax.vip
 wltmax.xyz
+wolsol.net
 wsevip.com
 wsexc.com
 xenomc.com
+xm.myle2d.com
 xm.r3ywv1.com
 xorqevinai.com
 xorxnode.com
